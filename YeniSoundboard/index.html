@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Çalışan Soundboard</title>
+</head>
+<body>
+    <h1>Mizahi Ses Tahtası</h1>
+    
+    <button onclick="sesiCal('calan-ses')">
+        Ben Böyle Hayatınızı...
+    </button>
+    
+    <script>
+        function sesiCal(dosyaAdi) {
+            // KOD BURADA MP3 ARIYOR. ÇÜNKÜ DOSYA GERÇEKTEN MP3'TÜR.
+            const ses = new Audio(`sounds/${dosyaAdi}.mp3`); 
+            
+            // Sesi çalmaya başla.
+            ses.play();
+        }
+    </script>
+</body>
+</html>
